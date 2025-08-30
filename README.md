@@ -20,6 +20,8 @@ python3 gesture_zip_simple.py
 python3 build_exe.py
 ./dist/GestureZipGame
 ```
+<img width="800" height="600" alt="cover_image" src="https://github.com/user-attachments/assets/7f85253d-a9f8-40fe-89b0-1304af3618dc" />
+
 
 ## 🎯 How to Play
 
