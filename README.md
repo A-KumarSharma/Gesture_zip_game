@@ -1,0 +1,43 @@
+# 🎮 Gesture Zip Game
+
+Control a sliding puzzle game using hand gestures!
+
+## 🚀 Quick Start
+
+### Option 1: Auto Setup
+```bash
+python3 setup.py
+```
+
+### Option 2: Manual Run
+```bash
+pip3 install --break-system-packages opencv-python mediapipe
+python3 gesture_zip_simple.py
+```
+
+### Option 3: Create Executable
+```bash
+python3 build_exe.py
+./dist/GestureZipGame
+```
+
+## 🎯 How to Play
+
+1. **👆 Point** with your index finger
+2. **🤏 Pinch** (bring thumb and index finger together) to click
+3. **🎯 Goal:** Arrange numbers 1-8 in order
+4. **❌ Press 'q'** in camera window to quit
+
+## 📋 Requirements
+
+- Python 3.6+
+- Webcam
+- opencv-python
+- mediapipe
+
+## 📁 Files
+
+- `zip.py` - Main game logic
+- `gesture_zip_simple.py` - Gesture controller
+- `setup.py` - Auto installer
+- `build_exe.py` - Create executable
