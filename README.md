@@ -22,6 +22,10 @@ python3 build_exe.py
 ```
 <img width="800" height="600" alt="cover_image" src="https://github.com/user-attachments/assets/7f85253d-a9f8-40fe-89b0-1304af3618dc" />
 
+# Demo video 
+[Screencast from 2025-08-31 12-16-12.webm](https://github.com/user-attachments/assets/335dc159-bba1-452a-b9cc-ba47325c30e0)
+
+
 
 ## 🎯 How to Play
 
